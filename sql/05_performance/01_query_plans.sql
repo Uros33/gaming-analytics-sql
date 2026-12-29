@@ -1,0 +1,1 @@
+-- TODO: Compare execution plans before and after indexing.

@@ -1,0 +1,36 @@
+# Local credentials and connection files
+.env
+.env.*
+!.env.example
+.pgpass
+pgpass.conf
+*.pem
+*.key
+credentials*.json
+*service-account*.json
+
+# Generated datasets and database backups
+/data/**
+!/data/raw/
+!/data/processed/
+!/data/rejected/
+!/data/*/.gitkeep
+*.csv
+*.parquet
+*.jsonl
+*.dump
+*.backup
+*.sql.gz
+*.log
+/exports/
+
+# Python, editors and OS
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

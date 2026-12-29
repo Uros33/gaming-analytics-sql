@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "players": 50000,
+  "start_date": "2025-01-01",
+  "end_date_inclusive": "2025-12-31",
+  "timezone": "UTC",
+  "currency": "EUR",
+  "batch_rows": 50000,
+  "max_level": 100,
+  "profile_weights": {"casual": 0.6, "regular": 0.3, "hardcore": 0.1},
+  "channel_weights": {"organic": 0.30, "google_ads": 0.25, "meta_ads": 0.20, "tiktok_ads": 0.10, "referral": 0.10, "influencer": 0.05},
+  "country_weights_percent": {
+    "BR":15, "IN":12, "TR":10, "DE":8, "GB":7, "ES":6, "IT":5, "FR":4, "ID":4, "US":3,
+    "AR":2, "MX":2, "RS":2, "PL":2, "PT":2, "NL":2, "HR":1, "RO":1, "GR":1, "BE":1,
+    "SE":1, "EG":1, "MA":1, "NG":1, "ZA":1, "AU":1, "CA":1, "JP":1, "KR":1, "CO":1
+  }
+}

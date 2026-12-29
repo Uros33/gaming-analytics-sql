@@ -1,0 +1,4 @@
+# Planned Python dependencies. Pin tested versions after environment setup.
+numpy
+psycopg[binary]
+python-dotenv
