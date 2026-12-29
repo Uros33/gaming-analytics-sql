@@ -1,8 +1,8 @@
 {
   "seed": 42,
   "players": 50000,
-  "start_date": "2025-01-01",
-  "end_date_inclusive": "2025-12-31",
+  "start_date": "2026-01-01",
+  "end_date_inclusive": "2026-12-31",
   "timezone": "UTC",
   "currency": "EUR",
   "batch_rows": 50000,

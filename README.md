@@ -6,7 +6,7 @@ How many new football managers return a week after signing up? Which acquisition
 
 ## Scope
 
-The simulation targets 50,000 registrations during 2025. Python will generate events in batches. PostgreSQL will store, validate and aggregate them. All model assumptions are illustrative. No real player data or commercial game metrics are used.
+The simulation targets 50,000 registrations during 2026. Python will generate events in batches. PostgreSQL will store, validate and aggregate them. All model assumptions are illustrative. No real player data or commercial game metrics are used.
 
 ## Reading guide
 

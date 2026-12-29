@@ -1,6 +1,6 @@
 # Metric definitions
 
-Use UTC calendar days unless explicitly reporting local behavior. The exclusive cutoff is 2026-01-01 00:00 UTC. Count unique player IDs. Use a full date spine, include zero-activity dates and return NULL for an undefined ratio.
+Use UTC calendar days unless explicitly reporting local behavior. The exclusive cutoff is 2027-01-01 00:00 UTC. Count unique player IDs. Use a full date spine, include zero-activity dates and return NULL for an undefined ratio.
 
 ## Acquisition and engagement
 
