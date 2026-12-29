@@ -1,0 +1,22 @@
+# Integrity checklist
+
+- [ ] BR01 Player IDs are unique.
+- [ ] BR02 Every player references a known country.
+- [ ] BR03 Every player has a valid acquisition channel.
+- [ ] BR04 The first session cannot precede registration.
+- [ ] BR05 Session end follows session start.
+- [ ] BR06 Sessions for a player do not overlap.
+- [ ] BR07 Each match belongs to an existing session.
+- [ ] BR08 Purchases reference existing players and products.
+- [ ] BR09 Purchase amounts are positive.
+- [ ] BR10 Goal counts are nonnegative.
+- [ ] BR11 Results agree with final scores.
+- [ ] BR12 Levels range from 1 to 100.
+- [ ] BR13 Levels never decrease.
+- [ ] BR14 Each successful purchase has exactly one matching completion event.
+- [ ] BR15 Each completed match has one start and one finish event.
+- [ ] BR16 Tutorial completion follows tutorial start.
+- [ ] BR17 No activity precedes registration.
+- [ ] BR18 A daily reward occurs at most once per player per local day.
+- [ ] BR19 Event IDs are unique.
+- [ ] BR20 Activities fall within the simulation window.
